@@ -1,0 +1,95 @@
+:nofooter:
+:sectnums:
+
+= Reading Assignment 4
+
+== Objective
+The assignment's goal is to get you familiar with some more advanced topics of css like classes, ids, specificity, the css box model, and floating.
+
+== Materials
+
+=== Classes and IDs
+. https://www.w3schools.com/cssref/sel_class.asp[Class Selector]
+. https://www.w3schools.com/cssref/sel_id.asp[ID Selector]
+
+=== Specificity
+Several rules can apply to the same element – https://www.w3schools.com/css/css_specificity.asp[specificity] decides which one wins.
+Concentrate on
+
+* Specificity Hierarchy
+* How to Calculate Specificity
+* Specificity Rules
+
+=== Block and Inline Elements
+Read through https://www.w3schools.com/css/css_display.asp[this section].
+Concentrate on
+
+* Block-level Elements
+* Inline Elements
+* Display: none
+* Override The Default Display Value
+
+=== CSS Box Model
+Read through https://www.w3schools.com/css/css_boxmodel.asp[this section].
+Afterwards read https://www.w3schools.com/css/css3_box-sizing.asp[box-sizing]: it explains why `width` alone does not tell you how wide a box really is.
+
+=== Floating
+Read through https://www.w3schools.com/css/css_float.asp[this section].
+
+=== Developer Tools
+Skim https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools[What are browser developer tools] and open them once (`F12`) on a page of your choice.
+We will use them in class, so know how to inspect an element and where the CSS rules of that element are shown.
+
+== Sample Questions
+We will have a short quiz about the topics you just read.
+To prepare and check your own level of knowledge answer these questions.
+
+=== Box Model
+. Block elements have which kind of characteristics?
+_ block elements always start on a new line and take up the full width available
+. Inline elements have which kind of characteristics?
+_ inline elements stay on the same line and only take up as much width as their content needs
+. What is the margin of a HTML element? Where can one find it?
+_  margins are used to create space around elements, outside of any defined borders
+. What is the padding of a HTML element? How does it differ from margin?
+_ padding is used to create space around an element's content, inside of any defined borders
+. An element has `width: 300px`, `padding: 20px` and a `border: 5px solid`. How wide is it on the screen – with `box-sizing: content-box`, and with `box-sizing: border-box`?
+_ 350px wide with content-box and 300px wide with border-box
+
+=== Classes and IDs
+. Write down a selector for a certain class
+_ to select elements with a specific class, write a . followed by the class name
+. Write down a selector for a certain html element of a certain class
+_ write the HTML element name, followed immediately by a ., and then the class name
+. Write down a selector for a certain id
+_ to select an element with a specific id, write a #, followed by the id of the element #id
+. Write down a selector for a certain HTML element of a certain id
+_ write the HTML element name, followed immediately by a #, and then the id name
+. Write down the start tag of a certain HTML element with a specific class.
+_  add the class="classname" attribute inside <tagname class="classname">
+. Write down the start tag of a certain HTML element with a specific id.
+_ add the id="idname" attribute inside <tagname id="idname">
+. Do classes select one or more elements?
+_ a class can select one or more elements multiple HTML elements can share the same class
+. Do ids select one or more elements?
+_ an id selects one unique element
+. How often can classes / ids occur on one page?
+_ a class can occur multiple times on a single page, whereas an id can occur only once per page
+. Why do we prefer classes over ids for styling?
+_ we prefer classes over IDs for styling because classes are reusable, allow multiple styles per element, and have lower CSS specificity
+
+=== Specificity
+. Two rules set a different `color` for the same element. Which one wins?
+_ the rule with the higher specificity wins and if both rules have the exact same specificity, the one written last in the code wins
+. Order these by specificity: `p`, `.intro`, `#teaser`, `article p`
+_  ordered from highest to lowest specificity, the selectors are #teaser, .intro, article p, and p
+. What happens if two rules have the same specificity?
+_ if the same rule is written twice or two rules have equal specificity, the latest rule the one written last in the CSS wins and is applied
+
+=== Floating
+. Write down the CSS declaration to make a HTML element float to the left
+_ the CSS declaration to make an HTML element float to the left is float: left;
+. Prevent a HTML element from floating around another (for a specific direction, for all directions)
+_ use the CSS clear property to prevent an element from wrapping around floated elements
+. What do we use floats for today – and what not?
+_ today we use float mainly for wrapping text around images, and we do not use it for entire webpage layouts
